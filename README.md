@@ -16,7 +16,7 @@ I like turning data into insights and ideas into working projects.
 | [Instructor Effectiveness Analysis](https://github.com/dhanalakshmias2807-ui/accredian-instructor-effectiveness) | Data analysis of what makes an instructor effective | Python, pandas, Jupyter |
 | [Supply Chain Emissions](https://github.com/dhanalakshmias2807-ui/supply-chain) | Charts of US supply-chain greenhouse gas emissions by industry | Python, pandas, seaborn |
 | [Data Science Mini Project](https://github.com/dhanalakshmias2807-ui/mini-project-datascience) | EDA pipeline on 4,120 quantum-circuit records | Python, pandas, matplotlib |
-| [Game of Bharath](https://github.com/dhanalakshmias2807-ui/gameOfBharath) | Web game that brings India's traditional board games to life (Smart India Hackathon) | JavaScript, HTML, CSS |
+| [Game of Bharath](https://github.com/dhanalakshmias2807-ui/gameOfBharath) · [play](https://dhanalakshmias2807-ui.github.io/gameOfBharath/) | Web game that brings India's traditional board games to life (Smart India Hackathon) | JavaScript, HTML, CSS |
 
 ## 📫 Let's connect
 
