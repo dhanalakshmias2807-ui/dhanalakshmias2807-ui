@@ -17,7 +17,7 @@ I like turning data into insights and ideas into working projects.
 | [Crop Disease: Lab to Field](https://github.com/dhanalakshmias2807-ui/crop-disease-lab-to-field) | Measures how much accuracy a lab-trained model loses on real farm photos, and tests ways to reduce the gap | Python, MobileNetV2, Colab |
 | [Electricity Anomaly Detection](https://github.com/dhanalakshmias2807-ui/electricity-anomaly-detection) | Finds abnormal electricity use in a steel plant from 35,040 readings | Python, Isolation Forest |
 | [Supply Chain Emissions](https://github.com/dhanalakshmias2807-ui/supply-chain) | Charts greenhouse gas emission factors for 1,016 US industries | Python, pandas, seaborn |
-| [Data Science Mini Project](https://github.com/dhanalakshmias2807-ui/mini-project-datascience) | EDA pipeline on 4,120 quantum-circuit records | Python, pandas, matplotlib |
+| [Data Science Mini Project](https://github.com/dhanalakshmias2807-ui/mini-project-datascience) | EDA pipeline on 4,134 quantum-circuit records | Python, pandas, matplotlib |
 | [Instructor Effectiveness Analysis](https://github.com/dhanalakshmias2807-ui/accredian-instructor-effectiveness) | Predicts low, medium or high teaching effectiveness from course data | Python, scikit-learn, Jupyter |
 
 ## 💻 Web projects
